@@ -1,3 +1,3 @@
 test page 1
-`[[Subpage]]`
-`[[Folder/Subpage]]`
+[[Subpage]]
+[[Folder/Subpage]]
